@@ -205,7 +205,7 @@ deno task test:watch     # Tests in watch mode
 deno task example:watch  # Build the example with watch
 deno task npm:build      # Build the npm artifact into .npm-dist/
 deno task npm:publish    # Build + npm publish
-deno task release        # Bump version (jsr:@marianmeres/deno-release)
+deno task release        # Bump version (jsr:@marianmeres/release)
 deno task publish        # deno publish + npm publish
 deno task rp             # release patch + publish
 deno task rpm            # release minor + publish
