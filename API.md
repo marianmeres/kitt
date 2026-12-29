@@ -259,7 +259,7 @@ All trigger listeners are detached by `destroy()`.
 
 ## Dependencies
 
-- Runtime: [`@marianmeres/ticker`](https://jsr.io/@marianmeres/ticker) — used
+- Runtime: [`@marianmeres/ticker`](https://github.com/marianmeres/ticker) — used
   via `createTickerRAF` for RAF-synced ticking.
 
 ## Platform Support
